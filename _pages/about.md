@@ -22,12 +22,9 @@ quantitative researcher at the Center for Advanced Governance in Moscow, Russia.
 been published in *Post-Soviet Affairs* and *East European Politics*.
 
 
-<!-- Optional, like the example site: dissertation committee
-**Dissertation committee:** [Name](link) (chair), [Name](link), [Name](link)
--->
 
-**Interests:** International Political Economy · Foreign Aid · Economic
-Coercion · International Statebuilding · Authoritarianism · Soviet and Russian Politics
+**Dissertation committee:**  Didac Queralt (chair), Kate Baldwin, Jennifer Gandhi, Emily Sellars
+
 
 ---
 
